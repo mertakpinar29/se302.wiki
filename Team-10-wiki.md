@@ -18,33 +18,33 @@ Manual
 
 This is the home screen you will see first when you run this application. 
 
-[Home Screen]([url=https://www.hizliresim.com/lha3mzh][img]https://i.hizliresim.com/lha3mzh.png[/img][/url])
+https://www.hizliresim.com/17wlt3c
 
 Create a Family Tree
 
 When you press “CREATE FAMILY TREE” button you will see.
 
-[Create]([url=https://www.hizliresim.com/ftfwuwz][img]https://i.hizliresim.com/ftfwuwz.png[/img][/url])
+https://www.hizliresim.com/ftfwuwz
  
 You should write your Family Tree Name and press “CREATE”.
 
-[First view]([url=https://www.hizliresim.com/ehqinx6][img]https://i.hizliresim.com/ehqinx6.png[/img][/url])
+https://www.hizliresim.com/ehqinx6
  
 You can add your family member or go back to home screen.
 
 If you press “Add new member” you will see.
 
-[New member]([url=https://www.hizliresim.com/f61o30o][img]https://i.hizliresim.com/f61o30o.png[/img][/url])
+https://www.hizliresim.com/f61o30o
  
 You should write “First Name”, “Last Name”, “Birth Date” and select “Gender” for family member information. Press “CREATE” button and your family member will be created.
 
-[After creation]([url=https://www.hizliresim.com/bkdiofz][img]https://i.hizliresim.com/bkdiofz.png[/img][/url])
+https://www.hizliresim.com/bkdiofz
 
 Import a Family Tree
 
 When you press “IMPORT FAMILY TREE” button you will see.
 
-[Import]([url=https://www.hizliresim.com/lha3mzh][img]https://i.hizliresim.com/lha3mzh.png[/img][/url])
+https://www.hizliresim.com/lha3mzh
  
 If you press “SELECT” button, you can select which family tree you want to see.
 
