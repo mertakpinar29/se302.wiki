@@ -19,6 +19,10 @@ In case you encounter any problems and bugs while you are running the program, p
 * [Report Issues Here](https://github.com/mertakpinar29/se302/issues)
 
 
+### Downloads the app.
+* [Download] (https://drive.google.com/file/d/1STwh1-yTbNoptPRKmi1vWF3JsMrFVvGg/view)
+
+
 
  
 
