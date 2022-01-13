@@ -11,11 +11,9 @@ Family Tree Application provides some main parts which you will be offered when 
 * **Help:** Brief about the Application.
 ### Family Tree Application User Manual
 It is suggested that you read our user manual for detailed information of our program.
-* [English Version](https://github.com/SnowyCodesU/Syllabus-Project-for-SE302/blob/Documents/user_manual_en.pdf)
+* [English Version](https://github.com/mfd10/se302/tree/documents)
 
-### Download Syllabus Editor
-Check out our Releases Page in the link below to download the versions of the editor.
-* [Releases Page](https://github.com/SnowyCodesU/Syllabus-Project-for-SE302/wiki/Releases)
+
 ### Problems and Bugs
 In case you encounter any problems and bugs while you are running the program, please report it in link below.
 * [Report Issues Here](https://github.com/mertakpinar29/se302/issues)
