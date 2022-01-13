@@ -11,7 +11,7 @@ Family Tree Application provides some main parts which you will be offered when 
 * **Help:** Brief about the Application.
 ### Family Tree Application User Manual
 It is suggested that you read our user manual for detailed information of our program.
-* [English Version](https://github.com/mfd10/se302/tree/documents)
+* [English Version](https://github.com/mfd10/se302/blob/documents/Family_Tree_App.pdf)
 
 
 ### Problems and Bugs
