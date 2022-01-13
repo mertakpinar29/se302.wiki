@@ -1,5 +1,3 @@
-Welcome to the se302 wiki!
-
 FAMILY TREE APPLICATION
 
 Family tree app allows you to create your own family tree. You can edit family members and add brief information about them.
